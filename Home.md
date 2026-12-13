@@ -2,7 +2,7 @@
 
 **Your apps, organized your way.**
 
-Fora.Deck (formerly XLibrary) is an application launcher and organizer for Windows and Linux.
+Fora.Deck is an application launcher and organizer for Windows and Linux.
 
 Keep everyday tools, games, and portable applications in one library, find them instantly, and open everything you need for a project with a single workspace.
 
