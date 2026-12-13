@@ -1,68 +1,94 @@
-# Welcome to the XLibrary Wiki
+# Welcome to the Fora.Deck Wiki
 
 **Your apps, organized your way.**
 
-XLibrary is an application launcher and organizer for Windows and Linux. Keep everyday tools, games, and portable applications in one library, find them quickly, and launch groups of applications for different tasks.
+Fora.Deck (formerly XLibrary) is an application launcher and organizer for Windows and Linux.
 
-This wiki covers **XLibrary 0.8.0**. XLibrary is under active development, so features and interfaces may change.
+Keep everyday tools, games, and portable applications in one library, find them instantly, and open everything you need for a project with a single workspace.
 
-[Download XLibrary](https://github.com/lappland-open/XLibrary/releases) · [Source code](https://github.com/lappland-open/XLibrary) · [Report an issue](https://github.com/lappland-open/XLibrary/issues)
+[Download Fora.Deck](https://github.com/ForaSource/Fora.Deck/releases) · [Source code](https://github.com/ForaSource/Fora.Deck) · [Report an issue](https://github.com/ForaSource/Fora.Deck/issues)
 
-## What can XLibrary do?
+## What can Fora.Deck do?
 
 - **Build your library.** Discover installed applications and Steam games, add entries manually, or import an existing catalog.
-- **Organize applications.** Use tags, favorites, and custom search aliases.
-- **Find and launch quickly.** Search by name or executable filename, with typo correction and English/Russian keyboard layout correction.
-- **Work with files.** Search indexed filenames, browse folders, and save frequently used paths to **My files**.
-- **Automate your workspace.** Create launch scenarios with ordered steps, optional delays, and browser profiles.
+- **Organize applications.** Use tags, favorites, custom icons, and search aliases.
+- **Find and launch quickly.** Search by name, executable filename, or alias, with typo correction and English/Russian keyboard layout correction.
+- **Work with files.** Search indexed filenames, browse folders, and save frequently used documents to My files.
+- **Monitor applications.** View running applications, their CPU and memory usage, and switch between windows where supported.
+- **Create launch scenarios.** Launch applications in a defined order with optional delays and browser profiles.
+- **Restore workspaces.** Open applications, documents, folders, and browser tabs together, with window positioning on supported desktops.
+- **Extend functionality.** Browse the plugin market, install themes, and manage plugin permissions.
 - **Customize the interface.** Choose a light, dark, or system theme, adjust text size, and switch between English and Russian.
-- **Back up your profile.** Preserve your catalog, settings, scenarios, and other profile data in a complete backup.
+- **Protect your library.** Create complete profile backups and recover moved applications.
 
-Your catalog and settings are stored locally. File search indexes filenames and metadata, not document contents.
+Your catalog and settings are stored locally. File search indexes filenames and metadata without indexing document contents.
 
 ## Get started
 
-1. Download a package from [GitHub Releases](https://github.com/lappland-open/XLibrary/releases).
-2. Start XLibrary and choose application discovery, manual entry, or profile restoration.
-3. Add tags and mark your most-used applications as favorites.
-4. Press **Ctrl+Alt+Space**, enter an application name, and press **Enter**.
+1. Download a package from [GitHub Releases](https://github.com/ForaSource/Fora.Deck/releases).
+2. Start Fora.Deck and complete the optional quick tour.
+3. Discover installed applications or drag an application into your library.
+4. Add tags and mark your most-used applications as favorites.
+5. Press **Ctrl+Alt+Space**, enter an application name, and press **Enter**.
 
-Use **Ctrl+Alt+Shift+Space** to open the full library. Shortcuts can be changed in settings; XLibrary must be running for its built-in global shortcuts.
+Use **Ctrl+Alt+Shift+Space** to open the full library.
 
-> **Wayland:** Global shortcuts require configuration through a supported desktop portal or your desktop's shortcut settings. See the Linux setup guide below.
+Shortcuts can be changed in settings. Fora.Deck must be running for its built-in global shortcuts.
 
-Try these searches:
+> [!NOTE]
+> On Wayland, global shortcuts require configuration through a supported desktop portal or your desktop's shortcut settings.
 
-| Query | Purpose |
+## Try a search
+
+| Query | Result |
 | --- | --- |
 | `code` | Find matching applications. |
+| `#dev` | Show applications tagged `dev`. |
 | `#dev code` | Search within the `dev` tag. |
 | `#work -#games` | Include `work` and exclude `games`. |
-| `*.pdf` | Find PDF filenames with file search enabled. |
-| `(2 + 3) * 4` | Calculate a result; press Enter to copy it. |
+| `*.pdf` | Find PDF files with file search enabled and Files selected. |
+| `@research` | Find a workspace in quick search. |
+| `(2 + 3) * 4` | Calculate a result and press Enter to copy it. |
 
-## Documentation
+## Explore the Wiki
 
-The following guides are maintained in the main repository:
-
-- [User guide](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/usage.md) — first launch, search, shortcuts, scenarios, and Linux setup.
-- [Catalog management](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/catalog.md) — discovery, Steam games, import/export, and bulk editing.
-- [Profiles and recovery](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/profile.md) — storage, backups, restoration, and moved applications.
-- [Updates](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/updates.md) — Stable and Preview channels and platform-specific upgrade procedures.
-- [Native UI plugins](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/plugins.md) — enabling modules, compatibility, and safe mode.
-- [Developer documentation](https://github.com/lappland-open/XLibrary/blob/HEAD/docs/README.md#developing-and-maintaining-xlibrary) — building, architecture, verification, and packaging.
+| Page | Description |
+| --- | --- |
+| [Getting Started](Getting-Started) | Installation, first launch, application discovery, and personalization. |
+| [Search and Files](Search-and-Files) | Search syntax, keyboard shortcuts, file indexing, and calculator. |
+| [Scenarios and Workspaces](Scenarios-and-Workspaces) | Launch automation, browser sets, and window layouts. |
+| [Plugins](Plugins) | Plugin market, installation, permissions, and safe mode. |
+| [Profiles and Updates](Profiles-and-Updates) | Backups, restoration, migration, and application updates. |
 
 ## Supported platforms
 
 | Platform | Distribution |
 | --- | --- |
-| Windows 10/11 x64 | Installer or portable ZIP. |
-| Linux x86_64 | DEB for Debian 13 or AppImage for compatible systems. |
+| Windows 10/11 x64 | Installer or portable ZIP |
+| Debian 13 x86_64 | DEB package |
+| Compatible Linux x86_64 systems | AppImage |
 
-AppImage compatibility depends on the host system. See the user guide for Linux requirements and setup.
+AppImage compatibility depends on the host system.
+
+## Developer resources
+
+Interested in contributing to Fora.Deck or creating your own plugins?
+
+- [Developer documentation](https://github.com/ForaSource/Fora.Deck/blob/main/docs/README.md)
+- [Build from source](https://github.com/ForaSource/Fora.Deck/blob/main/docs/building.md)
+- [Application architecture](https://github.com/ForaSource/Fora.Deck/blob/main/docs/architecture.md)
+- [Plugin development](https://github.com/ForaSource/Fora.Deck/blob/main/docs/plugins.md)
+- [Create a plugin with AI](https://github.com/ForaSource/Fora.Deck/blob/main/docs/plugin-authoring.md)
+- [Plugin registry](https://github.com/ForaSource/Fora.Deck.Plugins)
 
 ## Help and feedback
 
-Found a problem? [Open an issue](https://github.com/lappland-open/XLibrary/issues) with reproduction steps, your operating system, and relevant screenshots. On Linux, include your desktop environment and whether you use X11 or Wayland.
+Found a problem or have an idea for a new feature?
 
-XLibrary is available under the [MIT License](https://github.com/lappland-open/XLibrary/blob/HEAD/LICENSE).
+[Open an issue](https://github.com/ForaSource/Fora.Deck/issues) and include your Fora.Deck version, operating system, reproduction steps, and relevant screenshots.
+
+On Linux, include your desktop environment and whether you use X11 or Wayland.
+
+## License
+
+Fora.Deck is free and open-source software released under the [MIT License](https://github.com/ForaSource/Fora.Deck/blob/main/LICENSE).
